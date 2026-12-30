@@ -2,7 +2,7 @@
 
 A Generative AI app that helps students study from their own notes. Upload a PDF or TXT file, ask questions, get summaries or take a quiz.
 
-**Live app:** PASTE-YOUR-APP-LINK-HERE
+**Live app:** https://biotech-study-assistant-gj3nv9kizqsznoo3w9rrqu.streamlit.app/
 
 ## Features
 - **LLM API:** Google Gemini (gemini-3.5-flash-lite)
