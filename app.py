@@ -5,7 +5,7 @@ from pypdf import PdfReader
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-MODEL = "gemini-3.8-flash"  # if this fails, try "gemini-3.5-flash-lite"
+MODEL = "gemini-3.5-flash-lite"  # if this fails, try "gemini-3.5-flash-lite"
 
 # Prompt engineering: these instructions control how the AI behaves
 INSTRUCTIONS = """You are a friendly biotechnology tutor.
